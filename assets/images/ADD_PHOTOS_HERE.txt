@@ -1,0 +1,9 @@
+Add your real Google Business Profile / shop / product photos in this folder:
+- logo.png (your business logo)
+- og-image.jpg (1200x630 banner for WhatsApp / Google preview)
+- shop-front.jpg (your Bhavanipuram showroom photo)
+- laminates.jpg
+- acrylic-sheets.jpg
+- fluted-panels.jpg
+- charcoal-louvers.jpg
+- customized-laminates.jpg
