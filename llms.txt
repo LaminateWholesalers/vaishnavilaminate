@@ -6,15 +6,15 @@
 Vaishnavi Laminate serves trade buyers and interior professionals with decorative laminates, acrylic sheets, charcoal fluted panels, charcoal louvers and customized laminate design enquiries.
 
 ## Main website pages
-- Home: https://YOUR-DOMAIN.in/
-- Products: https://YOUR-DOMAIN.in/products.html
-- Decorative Laminates: https://YOUR-DOMAIN.in/laminates.html
-- Acrylic Sheets: https://YOUR-DOMAIN.in/acrylic-sheets.html
-- Charcoal Fluted Panels: https://YOUR-DOMAIN.in/fluted-panels.html
-- Charcoal Louvers: https://YOUR-DOMAIN.in/charcoal-louvers.html
-- Customized Laminates: https://YOUR-DOMAIN.in/customized-laminates.html
-- About: https://YOUR-DOMAIN.in/about.html
-- Contact: https://YOUR-DOMAIN.in/contact.html
+- Home: https://laminatewholesalers.github.io/vaishnavilaminate/
+- Products: https://laminatewholesalers.github.io/vaishnavilaminate/products.html
+- Decorative Laminates: https://laminatewholesalers.github.io/vaishnavilaminate/laminates.html
+- Acrylic Sheets: https://laminatewholesalers.github.io/vaishnavilaminate/acrylic-sheets.html
+- Charcoal Fluted Panels: https://laminatewholesalers.github.io/vaishnavilaminate/fluted-panels.html
+- Charcoal Louvers: https://laminatewholesalers.github.io/vaishnavilaminate/charcoal-louvers.html
+- Customized Laminates: https://laminatewholesalers.github.io/vaishnavilaminate/customized-laminates.html
+- About: https://laminatewholesalers.github.io/vaishnavilaminate/about.html
+- Contact: https://laminatewholesalers.github.io/vaishnavilaminate/contact.html
 
 ## Service area
 Vijayawada and supply enquiries across Andhra Pradesh. Confirm availability for each destination directly with the business.
