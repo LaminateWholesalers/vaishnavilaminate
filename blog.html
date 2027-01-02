@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Blog & Interior Guides | Vaishnavi Laminate Vijayawada</title>
+  <meta name="description" content="Daily interior design tips, laminate buying guides, acrylic sheet comparisons & fluted panel ideas from Vaishnavi Laminate, Vijayawada's wholesale interior supplier.">
+  <link rel="canonical" href="https://laminatewholesalers.github.io/vaishnavilaminate/blog.html">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #1f2937;
+      --accent: #b4833e;
+      --accent-light: #faf5ed;
+      --text: #374151;
+      --heading: #111827;
+      --bg: #f9fafb;
+      --card: #ffffff;
+      --border: #e5e7eb;
+      --whatsapp: #25d366;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text);
+      background-color: var(--bg);
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--heading);
+      text-decoration: none;
+    }
+    .brand span { color: var(--accent); }
+    .nav-links { display: flex; gap: 18px; align-items: center; }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text);
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--accent); }
+    .header-cta {
+      background: var(--primary);
+      color: #fff !important;
+      padding: 8px 16px;
+      border-radius: 6px;
+    }
+    .header-cta:hover { background: var(--accent); }
+
+    /* Hero */
+    .hero {
+      background: var(--accent-light);
+      border-bottom: 1px solid #eadbc2;
+      padding: 46px 20px 38px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 4vw, 2.7rem);
+      color: var(--heading);
+      margin-bottom: 10px;
+    }
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto;
+      color: #4b5563;
+      font-size: 1rem;
+    }
+
+    /* Filter Bar */
+    .filters {
+      max-width: 1120px;
+      margin: 28px auto 12px;
+      padding: 0 20px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .filter-btn {
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .filter-btn:hover, .filter-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    /* Blog Grid */
+    .blog-container {
+      max-width: 1120px;
+      margin: 24px auto 48px;
+      padding: 0 20px;
+    }
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 24px;
+    }
+
+    /* Post Card */
+    .post-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .post-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 24px rgba(0,0,0,0.06);
+    }
+    .card-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+    .tag-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-size: 0.78rem;
+    }
+    .tag {
+      background: var(--accent-light);
+      color: var(--accent);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .date { color: #6b7280; }
+    .post-card h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      line-height: 1.35;
+      color: var(--heading);
+      margin-bottom: 10px;
+    }
+    .post-card p {
+      font-size: 0.92rem;
+      color: #4b5563;
+      margin-bottom: 18px;
+      flex-grow: 1;
+    }
+    .read-more {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+    .read-more:hover { text-decoration: underline; }
+
+    /* Footer */
+    footer {
+      background: #111827;
+      color: #9ca3af;
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 0.88rem;
+    }
+    footer a { color: #e5c07b; text-decoration: none; }
+
+    /* Floating WhatsApp */
+    .wa-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--whatsapp);
+      color: #fff;
+      padding: 12px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+    }
+
+    @media (max-width: 640px) {
+      .nav-links a:not(.header-cta) { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="https://laminatewholesalers.github.io/vaishnavilaminate/" class="brand">Vaishnavi <span>Laminate</span></a>
+      <div class="nav-links">
+        <a href="https://laminatewholesalers.github.io/vaishnavilaminate/">Home</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="tel:+919019448018" class="header-cta">Call: 9019448018</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Vaishnavi Laminate Blog</h1>
+    <p>Buying guides, design ideas &amp; wholesale tips on Laminates, Acrylic Sheets, Fluted Panels, Charcoal Louvers &amp; WPC Rafters in Vijayawada.</p>
+  </section>
+
+  <!-- Category Filter Buttons -->
+  <div class="filters">
+    <button class="filter-btn active" onclick="filterPosts('all', this)">All Posts</button>
+    <button class="filter-btn" onclick="filterPosts('laminates', this)">Laminates</button>
+    <button class="filter-btn" onclick="filterPosts('acrylic', this)">Acrylic &amp; ASA</button>
+    <button class="filter-btn" onclick="filterPosts('panels', this)">Fluted Panels &amp; Louvers</button>
+    <button class="filter-btn" onclick="filterPosts('guide', this)">Buying Guides</button>
+  </div>
+
+  <!-- Posts Grid: YAHAN DAILY NAYE POST ADD KAREIN -->
+  <main class="blog-container">
+    <div class="blog-grid" id="blogGrid"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2027 <strong>Vaishnavi Laminate</strong> &bull; Wholesale Interior &amp; Decorative Materials, Bhavanipuram, Vijayawada</p>
+    <p style="margin-top:6px;">
+      <a href="https://laminatewholesalers.github.io/vaishnavilaminate/">Home</a> &bull;
+      <a href="tel:+919019448018">+91 9019448018</a>
+    </p>
+  </footer>
+
+  <a href="https://wa.me/919019448018?text=Hi%20Vaishnavi%20Laminate%2C%20I%20want%20wholesale%20rates%20and%20catalogue." class="wa-float" target="_blank" rel="noopener">WhatsApp Quote</a>
+
+  <script>
+    // =========================================================
+    // NAYA BLOG POST ADD KARNE KE LIYE SIRF UPAR EK OBJECT PASTE KAREIN
+    // =========================================================
+    const blogPosts = [
+      {
+        title: "Best Laminates Shop in Vijayawada – A Complete Wholesale Buying Guide",
+        category: "laminates",
+        tagLabel: "Laminates",
+        date: "Jan 2, 2027",
+        excerpt: "Looking for 1mm laminates, Sunmica sheets, matte, high-gloss or woodgrain finishes in Vijayawada? Check this complete wholesale buying guide.",
+        url: "best-laminates-shop-in-vijayawada.html"
+      }
+      // Example: Kal naya post add karna ho to comma (,) laga kar aise paste karein:
+      /*
+      ,{
+        title: "Acrylic Sheet vs High-Gloss Laminate – Which is Best for Modular Kitchen?",
+        category: "acrylic",
+        tagLabel: "Acrylic & ASA",
+        date: "Jan 3, 2027",
+        excerpt: "Compare scratch resistance, shine, durability and wholesale rates of Greymica Acrylic vs 1mm High-Gloss Laminates.",
+        url: "acrylic-vs-high-gloss-laminate.html"
+      }
+      */
+    ];
+
+    const grid = document.getElementById("blogGrid");
+
+    function renderPosts(filter = "all") {
+      grid.innerHTML = "";
+      const filtered = filter === "all" 
+        ? blogPosts 
+        : blogPosts.filter(p => p.category === filter);
+
+      filtered.forEach(post => {
+        const card = document.createElement("article");
+        card.className = "post-card";
+        card.innerHTML = `
+          <div class="card-body">
+            <div class="tag-row">
+              <span class="tag">${post.tagLabel}</span>
+              <span class="date">${post.date}</span>
+            </div>
+            <h2>${post.title}</h2>
+            <p>${post.excerpt}</p>
+            <a href="${post.url}" class="read-more">Read Full Guide →</a>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function filterPosts(category, btn) {
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderPosts(category);
+    }
+
+    // Initial load
+    renderPosts();
+  </script>
+
+</body>
+</html>
